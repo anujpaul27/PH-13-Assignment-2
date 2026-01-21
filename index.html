@@ -7,6 +7,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
+    <!-- Create Navbar -->
     <nav
       class="flex h-15 py-3 px-5 justify-between items-center bg-black text-white"
     >
@@ -28,6 +29,65 @@
       </button>
       <img class="lg:hidden w-3 h-3" src="assets/hamburger-menu.png" alt="" />
     </nav>
-    
+    <main>
+        <!-- Create banner Relative and absolute Banner -->
+      <header
+        class="lg:h-screen md:h-screen h-85 bg-[url('assets/hero-bg.png')] bg-cover bg-center relative"
+      >
+        <div
+          class="absolute inset-0 flex itmes-center justify-center lg:pt-20 md:pt-20 pt-10"
+        >
+          <div class="text-md animate-bounce bg-green-500 absolute h-7 w-12 lg:ml-40 md:ml-40 ml-20   text-center rounded-lg  ">New</div>
+          <div
+            class="lg:w-70 lg:h-70 md:w-60 md:h-60 w-40 h-40 bg-[url('assets/hero-circle.png')] bg-center bg-cover"
+          >
+            <!-- Top Microphone image -->
+            <img
+              class="lg:w-15 lg:h-20 md:w-15 md:h-20 w-10 h-15 lg:ml-27 md:ml-27 lg:ml-20 md:ml-20 lg:mt-25 md:mt-25 ml-15 mt-12"
+              src="assets/microphone.png"
+              alt=""
+            />
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="text-white text-center lg:py-95 md:py-95 py-50">
+          <h1 class="lg:text-5xl md:text-5xl text-2xl text-bold font-bold">
+            Tech<span
+              class="bg-gradient-to-r from-purple-500 to-pink-500 font-bold bg-clip-text text-transparent"
+              >Wave</span
+            >
+          </h1>
+          <p class="text-gray-400 lg:py-3 text-sm">
+            Your daily dose of tech insights, productivity hacks, and personal
+            growth
+          </p>
+
+          <!-- Listen on Spotify Button  -->  
+          <div class="flex gap-3 justify-center pt-2">
+            <div
+              class="bg-linear-65 from-purple-500 to-pink-500 flex justify-center items-center gap-1 lg:w-40 lg:h-10 rounded-full px-2"
+            >
+              <img
+                class="lg:w-4 lg:h-4 md:w-4 md:h-4 w-3 h-3"
+                src="assets/spotify.png"
+                alt=""
+              />
+              <h1 class="text-sm lg:text-md md:tex-md">Listen on spotify</h1>
+            </div>
+
+            <!-- Subscribe button  -->
+            <div
+              class="border border-green-500 gap-1 lg:w-40 lg:h-10 p-2 rounded-full flex justify-center items-center"
+            >
+              <img class="w-4 h-3" src="assets/message.png" alt="" />
+              <h1 class="text-green-500">Subscribe</h1>
+            </div>
+          </div>
+        </div>
+      </header>
+
+
+    </main>
 </body>
 </html>
